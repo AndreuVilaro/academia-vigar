@@ -212,5 +212,9 @@
   .gallery-photo {
     min-height: 240px;
   }
+  /* INFO - Caixes en vertical al mòbil */
 
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
 }
